@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Houda Douda 7 9rouda!</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&family=Orbitron:wght@500;700;900&display=swap');
+:root{--red:#ef3340;--gold:#f5c45e;--ink:#080b18;--paper:#f4f0e7;--muted:#b9bfd1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:white;font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:37px 37px;z-index:-1}
+button{font:inherit;cursor:pointer}
+.screen{min-height:100svh;display:grid;place-items:center;padding:28px;position:relative;overflow:hidden}
+.intro{background:radial-gradient(ellipse at 50% 65%,#341b49 0%,#11152d 48%,#080b18 78%)}
+.intro:after{content:"";position:absolute;width:500px;height:500px;border:1px solid #ffffff18;border-radius:50%;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff05;top:8%;left:50%;transform:translateX(-50%)}
+.panel{position:relative;z-index:1;text-align:center;width:min(650px,100%)}
+.kicker{font:700 11px Orbitron,sans-serif;letter-spacing:.28em;color:var(--gold);text-transform:uppercase}
+h1,h2,h3{font-family:'Bebas Neue',sans-serif;letter-spacing:.035em;margin:12px 0}
+h1{font-size:clamp(3.3rem,10vw,6.7rem);line-height:.88;text-shadow:0 5px 0 #7d1826,0 0 35px #ef334055}
+h1 span{color:var(--gold);display:block}
+.subtitle{color:var(--muted);line-height:1.7;max-width:470px;margin:18px auto}
+.cake-wrap{margin:25px auto 20px;width:190px;height:190px;position:relative;display:grid;place-items:center}
+.cake{position:absolute;bottom:17px;width:145px;height:78px;border-radius:12px 12px 18px 18px;background:linear-gradient(90deg,#a92d49,#ef6b83 45%,#a92d49);box-shadow:inset 0 -12px #751e39,0 13px 25px #0008}
+.cake:before{content:"";position:absolute;top:-13px;left:0;width:100%;height:26px;border-radius:50%;background:#ffe5d7}
+.cake:after{content:"";position:absolute;top:18px;left:0;width:100%;height:7px;background:#ffd3b9}
+.candle{position:absolute;bottom:94px;width:13px;height:53px;border-radius:4px;background:repeating-linear-gradient(135deg,#fff 0 7px,#ef3340 7px 14px);z-index:2}
+.flame{position:absolute;bottom:144px;width:20px;height:30px;background:radial-gradient(ellipse at 50% 70%,#fff8b7 0 18%,#ffb52f 43%,#ff5c22 70%,transparent 72%);border-radius:50% 50% 45% 45%;filter:drop-shadow(0 0 12px #ff9d32);animation:flicker .7s infinite alternate;transform-origin:50% 100%;z-index:3}
+.flame.out{display:none}
+@keyframes flicker{from{transform:rotate(-5deg) scale(.94)}to{transform:rotate(5deg) scale(1.08)}}
+.btn{border:0;border-radius:999px;padding:14px 23px;background:var(--red);color:white;font-weight:700;box-shadow:0 7px 0 #8c1e2a;transition:.15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 9px 0 #8c1e2a}
+.btn.secondary{background:#202944;box-shadow:0 7px 0 #101729;border:1px solid #ffffff20}
+.small{font-size:12px;color:#9ca5bd;margin-top:15px;line-height:1.5}
+#main{display:none;background:linear-gradient(180deg,#0a0e20,#15142b 50%,#090c19)}
+.topbar{position:absolute;top:22px;left:25px;right:25px;display:flex;justify-content:space-between;align-items:center;font:700 10px Orbitron;letter-spacing:.14em;color:#c5c9d8}
+.stamp{border:1px solid #ffffff35;padding:8px 11px;border-radius:3px}
+.hero{padding:100px 24px 65px;text-align:center;max-width:900px;margin:auto}
+.hero h2{font-size:clamp(3.4rem,9vw,7rem);line-height:.9}
+.hero h2 em{font-style:normal;color:var(--gold)}
+.hero p{max-width:620px;margin:22px auto;color:var(--muted);line-height:1.8}
+.section{max-width:1050px;margin:0 auto;padding:55px 24px}
+.section-title{text-align:center;font-size:clamp(2.5rem,6vw,4rem)}
+.section-lead{text-align:center;color:var(--muted);margin:-3px auto 30px;max-width:600px;line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:17px}
+.card{min-height:250px;padding:23px;border:1px solid #ffffff20;border-radius:15px;background:linear-gradient(145deg,#ffffff12,#ffffff04);position:relative;overflow:hidden}
+.card:after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-65px;bottom:-75px;background:var(--glow);filter:blur(35px);opacity:.3}
+.symbol{font:900 42px Orbitron;color:var(--accent);text-shadow:0 0 25px var(--accent)}
+.card h3{font-size:2rem;margin:14px 0 5px}
+.card p{color:#c1c6d5;font-size:14px;line-height:1.65;margin:0;position:relative;z-index:1}
+.vision{--accent:#e7b65a;--glow:#f3bd58}.loki{--accent:#61d49b;--glow:#23a96e}.wanda{--accent:#f05b6b;--glow:#d52145}.doom{--accent:#a9b7ad;--glow:#7a9b87}
+.roast{background:linear-gradient(135deg,#541b2a,#17172d);border:1px solid #ef334055;border-radius:18px;padding:30px;text-align:center;max-width:760px;margin:0 auto}
+.roast h2{font-size:3rem}.roast p{color:#f2dfe2;line-height:1.8;font-size:16px}
+.bigline{font:clamp(2rem,5vw,3.5rem) 'Bebas Neue';color:var(--gold);margin:15px 0}
+.final{padding:90px 24px 110px;text-align:center;background:radial-gradient(ellipse at center,#372044 0%,#090c19 70%)}
+.final h2{font-size:clamp(3rem,8vw,6rem)}
+.final p{max-width:650px;margin:15px auto;color:#c4c8d5;line-height:1.8}
+.signature{color:var(--gold);font:700 12px Orbitron;letter-spacing:.18em;margin-top:35px}
+.hidden{display:none!important}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:10}
+@media(max-width:560px){.topbar{font-size:8px;left:14px;right:14px}.stamp{padding:6px}.section{padding:42px 18px}.card{min-height:210px}}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<section class="screen intro" id="intro">
+  <div class="panel">
+    <div class="kicker">Avengers-level birthday protocol</div>
+    <h1>HAPPY BIRTHDAY <span>HOUDA!</span></h1>
+    <p class="subtitle">Before the multiverse can celebrate, one very important mission must be completed.</p>
+    <div class="cake-wrap" aria-label="Birthday cake with a lit candle">
+      <div class="flame" id="flame"></div><div class="candle"></div><div class="cake"></div>
+    </div>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+      <button class="btn" id="micBtn">Blow out the candle</button>
+      <button class="btn secondary" id="clickBtn">Tap if the mic fails</button>
+    </div>
+    <p class="small" id="micHint">Allow microphone access, then blow toward your phone or laptop. No microphone? Use the backup button.</p>
+  </div>
+</section>
+<main id="main">
+  <div class="topbar"><span>MARVEL MULTIVERSE // CLASSIFIED</span><span class="stamp">FILE: HOUDA-7Q</span></div>
+  <header class="hero">
+    <div class="kicker">The multiverse has issued a birthday alert</div>
+    <h2>HOUDA DOUDA<br><em>7 9ROUDA</em></h2>
+    <p>Happy birthday, 7anounti. Today, the timelines pause, the Avengers clock out, and even Doctor Doom has agreed to put his world domination plans on hold. Briefly. Don't get used to it.</p>
+    <div class="bigline">ONE MORE YEAR. STILL CHAOTIC.</div>
+  </header>
+  <section class="section">
+    <h2 class="section-title">Your multiverse lineup</h2>
+    <p class="section-lead">A highly scientific character assessment. The council has reviewed the evidence.</p>
+    <div class="cards">
+      <article class="card vision"><div class="symbol">V</div><h3>VISION</h3><p>For the calm, thoughtful side of you. He would probably explain the meaning of life to you. You would probably ignore him and do whatever you wanted.</p></article>
+      <article class="card loki"><div class="symbol">ᛚ</div><h3>LOKI</h3><p>For the mischief, the dramatic entrances, and the talent for turning a normal day into a whole cinematic event. Respectfully: suspicious behaviour.</p></article>
+      <article class="card wanda"><div class="symbol">W</div><h3>WANDA</h3><p>For the main-character energy. If something goes wrong, we are not saying you rewrote reality. We are just saying the evidence is inconclusive.</p></article>
+      <article class="card doom"><div class="symbol">D</div><h3>DOCTOR DOOM</h3><p>He has conquered kingdoms, challenged gods, and still cannot explain your decisions. Even Doom has limits.</p></article>
+    </div>
+  </section>
+  <section class="section">
+    <div class="roast">
+      <div class="kicker">A message from your totally unbiased friend</div>
+      <h2>THE REAL MULTIVERSE WAR</h2>
+      <p>You're out here liking girls, and somehow I'm the one pulling more girls than you. The universe clearly has a weird sense of humour. Don't worry, 7 9rouda, I'll try to leave a few for you in the next timeline.</p>
+      <div class="bigline">Skill issue? Or just bad matchmaking?</div>
+      <p>For legal reasons, this is friendly teasing. Our friendship remains strictly platonic. No romantic subplot. Not even a post-credit scene.</p>
+    </div>
+  </section>
+  <section class="final">
+    <div class="kicker">A final wish across all timelines</div>
+    <h2>LIVE LONG,<br><span style="color:var(--gold)">7ANOUNTI.</span></h2>
+    <p>May your life be full of good people, ridiculous stories, big wins, and enough happiness to make even Loki smile without plotting something.</p>
+    <p>And please live long enough to see me die. It's important to me that you are there to witness the historical event and deliver a respectful roast at my funeral. Don't let me down.</p>
+    <p>Stay iconic, stay slightly unhinged, and never let Doctor Doom borrow your birthday cake.</p>
+    <div class="signature">HAPPY BIRTHDAY, HOUDA DOUDA 7 9ROUDA</div>
+    <p class="small">End of transmission. The multiverse wishes you well.</p>
+  </section>
+</main>
+<script>
+const flame=document.getElementById('flame'), intro=document.getElementById('intro'), main=document.getElementById('main');
+let done=false, stream=null, audioCtx=null, analyser=null, micTimer=null;
+function celebrate(){
+ if(done)return; done=true; flame.classList.add('out');
+ document.querySelector('.cake-wrap').style.filter='drop-shadow(0 0 22px #f5c45e55)';
+ setTimeout(()=>{intro.style.display='none';main.style.display='block';window.scrollTo(0,0);burst();},900);
+ if(stream)stream.getTracks().forEach(t=>t.stop());
+ if(micTimer)clearInterval(micTimer);
+}
+document.getElementById('clickBtn').addEventListener('click',celebrate);
+document.getElementById('micBtn').addEventListener('click',async()=>{
+ const hint=document.getElementById('micHint');
+ try{
+  stream=await navigator.mediaDevices.getUserMedia({audio:true});
+  audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+  const source=audioCtx.createMediaStreamSource(stream); analyser=audioCtx.createAnalyser();analyser.fftSize=1024;source.connect(analyser);
+  const data=new Uint8Array(analyser.fftSize);hint.textContent='Microphone on. Blow toward the mic now.';
+  let loudCount=0;
+  micTimer=setInterval(()=>{
+   analyser.getByteTimeDomainData(data);let sum=0;
+   for(let i=0;i<data.length;i++){const v=(data[i]-128)/128;sum+=v*v;}
+   const rms=Math.sqrt(sum/data.length);
+   loudCount=rms>0.17?loudCount+1:Math.max(0,loudCount-1);
+   if(loudCount>=3)celebrate();
+  },100);
+ }catch(e){hint.textContent='Microphone unavailable or permission denied. Use “Tap if the mic fails” to blow out the candle.';}
+});
+function burst(){
+ const c=document.getElementById('confetti'),ctx=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;
+ const bits=Array.from({length:150},()=>({x:Math.random()*c.width,y:-Math.random()*c.height,v:2+Math.random()*5,s:3+Math.random()*5,a:Math.random()*6.28}));
+ let frame=0;function draw(){ctx.clearRect(0,0,c.width,c.height);bits.forEach((b,i)=>{b.y+=b.v;b.x+=Math.sin(frame/20+i)*1.2;b.a+=.08;ctx.save();ctx.translate(b.x,b.y);ctx.rotate(b.a);ctx.fillStyle=['#ef3340','#f5c45e','#66d6a2','#ffffff'][i%4];ctx.fillRect(-b.s,-b.s,b.s*2,b.s*2);ctx.restore();});frame++;if(frame<180)requestAnimationFrame(draw);else ctx.clearRect(0,0,c.width,c.height);}draw();
+}
+window.addEventListener('resize',()=>{const c=document.getElementById('confetti');c.width=innerWidth;c.height=innerHeight;});
+</script>
+</body>
+</html>
